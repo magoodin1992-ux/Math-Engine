@@ -1,0 +1,719 @@
+{
+  "schema": "MATH_ENGINE_THEOREM_GRAPH_V1",
+  "records": [
+    {
+      "id": "MEF02_QUANTIFIED_TRANSFER",
+      "source_ir": {
+        "schema": "MATH_ENGINE_GOAL_IR_V1",
+        "signature": {
+          "sorts": {
+            "Entity": "uninterpreted"
+          },
+          "constants": {},
+          "functions": {
+            "send": {
+              "args": [
+                "Entity"
+              ],
+              "result": "Entity"
+            }
+          },
+          "predicates": {
+            "Ready": [
+              "Entity"
+            ],
+            "Done": [
+              "Entity"
+            ]
+          }
+        },
+        "definitions": {},
+        "parameters": {},
+        "assumptions": {
+          "at_least_one_ready": {
+            "op": "exists",
+            "var": "x",
+            "sort": "Entity",
+            "body": {
+              "op": "pred",
+              "name": "Ready",
+              "args": [
+                {
+                  "op": "var",
+                  "name": "x"
+                }
+              ]
+            }
+          },
+          "ready_implies_sent_done": {
+            "op": "forall",
+            "var": "x",
+            "sort": "Entity",
+            "body": {
+              "op": "implies",
+              "args": [
+                {
+                  "op": "pred",
+                  "name": "Ready",
+                  "args": [
+                    {
+                      "op": "var",
+                      "name": "x"
+                    }
+                  ]
+                },
+                {
+                  "op": "pred",
+                  "name": "Done",
+                  "args": [
+                    {
+                      "op": "fun",
+                      "name": "send",
+                      "args": [
+                        {
+                          "op": "var",
+                          "name": "x"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "statement": {
+          "op": "exists",
+          "var": "y",
+          "sort": "Entity",
+          "body": {
+            "op": "pred",
+            "name": "Done",
+            "args": [
+              {
+                "op": "var",
+                "name": "y"
+              }
+            ]
+          }
+        }
+      },
+      "source_ir_sha256": "c2dda27f5804da4f8ad767fd34143e443ae1f050b4f1aba74b24abf3724e3b9b",
+      "certificate": {
+        "goal": {
+          "premises": {
+            "at_least_one_ready": [
+              "exists",
+              [
+                "var",
+                "b1",
+                "Entity"
+              ],
+              [
+                "pred",
+                "Ready",
+                [
+                  [
+                    "var",
+                    "b1",
+                    "Entity"
+                  ]
+                ]
+              ]
+            ],
+            "ready_implies_sent_done": [
+              "forall",
+              [
+                "var",
+                "b2",
+                "Entity"
+              ],
+              [
+                "imp",
+                [
+                  "pred",
+                  "Ready",
+                  [
+                    [
+                      "var",
+                      "b2",
+                      "Entity"
+                    ]
+                  ]
+                ],
+                [
+                  "pred",
+                  "Done",
+                  [
+                    [
+                      "fun",
+                      "send",
+                      [
+                        [
+                          "var",
+                          "b2",
+                          "Entity"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          },
+          "relation": "theorem",
+          "signature": {
+            "constants": {},
+            "functions": {
+              "send": {
+                "args": [
+                  "Entity"
+                ],
+                "result": "Entity"
+              }
+            },
+            "predicates": {
+              "Done": [
+                "Entity"
+              ],
+              "Ready": [
+                "Entity"
+              ]
+            },
+            "sorts": [
+              "Entity"
+            ]
+          },
+          "statement": [
+            "exists",
+            [
+              "var",
+              "b3",
+              "Entity"
+            ],
+            [
+              "pred",
+              "Done",
+              [
+                [
+                  "var",
+                  "b3",
+                  "Entity"
+                ]
+              ]
+            ]
+          ]
+        },
+        "nodes": [
+          {
+            "goal": {
+              "premises": {
+                "at_least_one_ready": [
+                  "exists",
+                  [
+                    "var",
+                    "b1",
+                    "Entity"
+                  ],
+                  [
+                    "pred",
+                    "Ready",
+                    [
+                      [
+                        "var",
+                        "b1",
+                        "Entity"
+                      ]
+                    ]
+                  ]
+                ],
+                "ready_implies_sent_done": [
+                  "forall",
+                  [
+                    "var",
+                    "b2",
+                    "Entity"
+                  ],
+                  [
+                    "imp",
+                    [
+                      "pred",
+                      "Ready",
+                      [
+                        [
+                          "var",
+                          "b2",
+                          "Entity"
+                        ]
+                      ]
+                    ],
+                    [
+                      "pred",
+                      "Done",
+                      [
+                        [
+                          "fun",
+                          "send",
+                          [
+                            [
+                              "var",
+                              "b2",
+                              "Entity"
+                            ]
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              },
+              "relation": "theorem",
+              "signature": {
+                "constants": {},
+                "functions": {
+                  "send": {
+                    "args": [
+                      "Entity"
+                    ],
+                    "result": "Entity"
+                  }
+                },
+                "predicates": {
+                  "Done": [
+                    "Entity"
+                  ],
+                  "Ready": [
+                    "Entity"
+                  ]
+                },
+                "sorts": [
+                  "Entity"
+                ]
+              },
+              "statement": [
+                "exists",
+                [
+                  "var",
+                  "b3",
+                  "Entity"
+                ],
+                [
+                  "pred",
+                  "Done",
+                  [
+                    [
+                      "var",
+                      "b3",
+                      "Entity"
+                    ]
+                  ]
+                ]
+              ]
+            },
+            "witness": {
+              "kind": "resolution",
+              "steps": [
+                [
+                  1,
+                  2,
+                  1,
+                  0
+                ],
+                [
+                  3,
+                  0,
+                  0,
+                  0
+                ]
+              ]
+            }
+          }
+        ],
+        "result": {
+          "resolution_steps": 2,
+          "scope": "CLASSICAL_MANY_SORTED_FIRST_ORDER_WITH_IDENTITY",
+          "statement": [
+            "exists",
+            [
+              "var",
+              "b3",
+              "Entity"
+            ],
+            [
+              "pred",
+              "Done",
+              [
+                [
+                  "var",
+                  "b3",
+                  "Entity"
+                ]
+              ]
+            ]
+          ],
+          "status": "PROVED"
+        },
+        "schema": "MATH_ENGINE_RESEARCH_CERT_V1",
+        "scope": "EXACT_RATIONAL_FORMAL_JET_AND_CLASSICAL_FIRST_ORDER_GOALS",
+        "sha256": "ec8fc9dd4a6b0dddd73d2d9ecc911045430069a8f3c3a708c4b534e44686eca3"
+      },
+      "certificate_sha256": "9888543c50172cd6aa844759de0e4956b12545b33ff3120c10b5198f26d2272d",
+      "native_source_sha256": "8d766c458c44988656d5f06b52eefc48d96dec4a4c426289e4c6571bafc5ced1",
+      "native_checker_sha256": "8d766c458c44988656d5f06b52eefc48d96dec4a4c426289e4c6571bafc5ced1",
+      "evidence_ref": "RESEARCH:engine/certification/ME_F02/QUANTIFIED_ENTAILMENT_TRUE_RESULT.json",
+      "evidence_sha256": "fb586e87f36d4f9f49a268559e8fc4385e6c12a1667219a180ff96271144b09a",
+      "statement_shape_sha256": "a5bcb28154aa8b701d1a61915fc508102f9cdff61fe63e76406a2c2d966bc1d2"
+    },
+    {
+      "id": "MEF02_FINITE_DOMAIN_AND_CAPTURE_SAFE",
+      "source_ir": {
+        "schema": "MATH_ENGINE_GOAL_IR_V1",
+        "signature": {
+          "sorts": {
+            "Agent": "uninterpreted"
+          },
+          "constants": {
+            "Ada": "Agent",
+            "Ben": "Agent"
+          },
+          "functions": {},
+          "predicates": {
+            "Trusted": [
+              "Agent"
+            ]
+          }
+        },
+        "definitions": {
+          "SomeTrusted": {
+            "kind": "predicate",
+            "parameters": [
+              {
+                "name": "x",
+                "sort": "Agent"
+              }
+            ],
+            "result": null,
+            "body": {
+              "op": "exists",
+              "var": "x",
+              "sort": "Agent",
+              "body": {
+                "op": "pred",
+                "name": "Trusted",
+                "args": [
+                  {
+                    "op": "var",
+                    "name": "x"
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "parameters": {},
+        "assumptions": {
+          "trust_ada": {
+            "op": "pred",
+            "name": "Trusted",
+            "args": [
+              {
+                "op": "const",
+                "name": "Ada"
+              }
+            ]
+          }
+        },
+        "statement": {
+          "op": "forall",
+          "var": "y",
+          "sort": "Agent",
+          "domain": {
+            "members": [
+              {
+                "op": "const",
+                "name": "Ada"
+              },
+              {
+                "op": "const",
+                "name": "Ben"
+              }
+            ]
+          },
+          "body": {
+            "op": "pred",
+            "name": "SomeTrusted",
+            "args": [
+              {
+                "op": "var",
+                "name": "y"
+              }
+            ]
+          }
+        }
+      },
+      "source_ir_sha256": "ccf451a77a9ac402af20e60cf914aca8f3ce041d665700d727e0ef62c23beccf",
+      "certificate": {
+        "goal": {
+          "premises": {
+            "trust_ada": [
+              "pred",
+              "Trusted",
+              [
+                [
+                  "const",
+                  "Ada"
+                ]
+              ]
+            ]
+          },
+          "relation": "theorem",
+          "signature": {
+            "constants": {
+              "Ada": "Agent",
+              "Ben": "Agent"
+            },
+            "functions": {},
+            "predicates": {
+              "Trusted": [
+                "Agent"
+              ]
+            },
+            "sorts": [
+              "Agent"
+            ]
+          },
+          "statement": [
+            "forall",
+            [
+              "var",
+              "b1",
+              "Agent"
+            ],
+            [
+              "imp",
+              [
+                "or",
+                [
+                  "eq",
+                  [
+                    "var",
+                    "b1",
+                    "Agent"
+                  ],
+                  [
+                    "const",
+                    "Ada"
+                  ]
+                ],
+                [
+                  "eq",
+                  [
+                    "var",
+                    "b1",
+                    "Agent"
+                  ],
+                  [
+                    "const",
+                    "Ben"
+                  ]
+                ]
+              ],
+              [
+                "exists",
+                [
+                  "var",
+                  "b2",
+                  "Agent"
+                ],
+                [
+                  "pred",
+                  "Trusted",
+                  [
+                    [
+                      "var",
+                      "b2",
+                      "Agent"
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        },
+        "nodes": [
+          {
+            "goal": {
+              "premises": {
+                "trust_ada": [
+                  "pred",
+                  "Trusted",
+                  [
+                    [
+                      "const",
+                      "Ada"
+                    ]
+                  ]
+                ]
+              },
+              "relation": "theorem",
+              "signature": {
+                "constants": {
+                  "Ada": "Agent",
+                  "Ben": "Agent"
+                },
+                "functions": {},
+                "predicates": {
+                  "Trusted": [
+                    "Agent"
+                  ]
+                },
+                "sorts": [
+                  "Agent"
+                ]
+              },
+              "statement": [
+                "forall",
+                [
+                  "var",
+                  "b1",
+                  "Agent"
+                ],
+                [
+                  "imp",
+                  [
+                    "or",
+                    [
+                      "eq",
+                      [
+                        "var",
+                        "b1",
+                        "Agent"
+                      ],
+                      [
+                        "const",
+                        "Ada"
+                      ]
+                    ],
+                    [
+                      "eq",
+                      [
+                        "var",
+                        "b1",
+                        "Agent"
+                      ],
+                      [
+                        "const",
+                        "Ben"
+                      ]
+                    ]
+                  ],
+                  [
+                    "exists",
+                    [
+                      "var",
+                      "b2",
+                      "Agent"
+                    ],
+                    [
+                      "pred",
+                      "Trusted",
+                      [
+                        [
+                          "var",
+                          "b2",
+                          "Agent"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            },
+            "witness": {
+              "kind": "resolution",
+              "steps": [
+                [
+                  2,
+                  0,
+                  0,
+                  0
+                ]
+              ]
+            }
+          }
+        ],
+        "result": {
+          "resolution_steps": 1,
+          "scope": "CLASSICAL_MANY_SORTED_FIRST_ORDER_WITH_IDENTITY",
+          "statement": [
+            "forall",
+            [
+              "var",
+              "b1",
+              "Agent"
+            ],
+            [
+              "imp",
+              [
+                "or",
+                [
+                  "eq",
+                  [
+                    "var",
+                    "b1",
+                    "Agent"
+                  ],
+                  [
+                    "const",
+                    "Ada"
+                  ]
+                ],
+                [
+                  "eq",
+                  [
+                    "var",
+                    "b1",
+                    "Agent"
+                  ],
+                  [
+                    "const",
+                    "Ben"
+                  ]
+                ]
+              ],
+              [
+                "exists",
+                [
+                  "var",
+                  "b2",
+                  "Agent"
+                ],
+                [
+                  "pred",
+                  "Trusted",
+                  [
+                    [
+                      "var",
+                      "b2",
+                      "Agent"
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ],
+          "status": "PROVED"
+        },
+        "schema": "MATH_ENGINE_RESEARCH_CERT_V1",
+        "scope": "EXACT_RATIONAL_FORMAL_JET_AND_CLASSICAL_FIRST_ORDER_GOALS",
+        "sha256": "774595dd739932962db4ac7a1a8c55232c7157a6bd944dd1c7581b8fde0aafba"
+      },
+      "certificate_sha256": "917dcbfcd8cdbd3315c233fc0cd82cb318e2c1df84483c2ff561db7e281af82e",
+      "native_source_sha256": "8d766c458c44988656d5f06b52eefc48d96dec4a4c426289e4c6571bafc5ced1",
+      "native_checker_sha256": "8d766c458c44988656d5f06b52eefc48d96dec4a4c426289e4c6571bafc5ced1",
+      "evidence_ref": "RESEARCH:engine/certification/ME_F02/DEFINITION_HYGIENE_AND_FINITE_DOMAIN_RESULT.json",
+      "evidence_sha256": "992c1f96a2aa40ae5dcd661c1f265485a43c545c768325eb0920f078d3ece9fb",
+      "statement_shape_sha256": "9985c1c2184a008940d3ed9a1708290442dfb4de43c21d832ca97b4ea182c99e"
+    }
+  ]
+}

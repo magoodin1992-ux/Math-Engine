@@ -1,0 +1,35 @@
+name: Verify Math Engine
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  verify:
+    name: Build Rust Kernel & Verify (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Set up Rust toolchain
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Build zero-dependency Rust fast kernel (me_fast_kernel)
+        working-directory: crates/me_fast_kernel
+        run: cargo build --release
+
+      - name: Run full verification, AST isolation, extension audit & MCP suite
+        run: python scripts/verify_all.py

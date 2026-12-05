@@ -1,0 +1,37 @@
+{
+  "schema": "MATH_ENGINE_EXTENSION_MANIFEST_V1",
+  "name": "quadratic_reciprocity",
+  "version": "1.0.0",
+  "family": "EXTENSION_NUMBER_THEORY",
+  "description": "Exact Legendre/Jacobi symbols, quadratic reciprocity law verification, and Tonelli-Shanks modular square-root certificates with independent zero-import v0 replay",
+  "task_schema": "MATH_ENGINE_EXT_QUADRATIC_RECIPROCITY_TASK_V1",
+  "cert_schema": "MATH_ENGINE_EXT_QUADRATIC_RECIPROCITY_CERT_V1",
+  "solver_file": "solver.py",
+  "checker_file": "checker.py",
+  "solver_fn": "solve",
+  "checker_fn": "verify",
+  "author": "Math Engine v2.1 Reference Extension",
+  "resource_contract": "EXTENSION_BOUNDED_EXACT",
+  "tags": ["number-theory", "legendre", "jacobi", "quadratic-reciprocity", "modular-sqrt"],
+  "test_file": "test_extension.py",
+  "examples": [
+    {
+      "title": "Verify Quadratic Reciprocity for primes p=1000003, q=1000033",
+      "task": {
+        "schema": "MATH_ENGINE_EXT_QUADRATIC_RECIPROCITY_TASK_V1",
+        "op": "reciprocity_law",
+        "p": 1000003,
+        "q": 1000033
+      }
+    },
+    {
+      "title": "Certified modular square root of 5 mod 1000000009",
+      "task": {
+        "schema": "MATH_ENGINE_EXT_QUADRATIC_RECIPROCITY_TASK_V1",
+        "op": "modular_sqrt",
+        "a": 5,
+        "p": 1000000009
+      }
+    }
+  ]
+}

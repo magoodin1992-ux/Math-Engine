@@ -1,0 +1,29 @@
+{
+  "admitted_metadata_rows": 49,
+  "admitted_rule_rows": 21,
+  "derivation": "Only exact original checker source bytes and original metadata/fol_h_rules rows. Original unmodified parent archives kept in HISTORY_AUTHORITIES sidecar; no new mathematical axiom admitted.",
+  "files": {
+    "LOGIC_FOL_RUNTIME.sqlite": {
+      "sha256": "74c2eadd95a5b0187fb1a28cbc73357ec6407928e0b11ad98e55a6441bc87c26",
+      "size_bytes": 155648
+    },
+    "composition_replay.py": {
+      "sha256": "b4483fbf94466eea6376fee72efdd3ee383f6ff4dfc9559ecd20d3bd2a640e12",
+      "size_bytes": 18760
+    },
+    "independent_stage03.py": {
+      "sha256": "2bc63521a5c482d8f67a49185a55020a35459184a177799ae89041cbb4791dac",
+      "size_bytes": 23965
+    },
+    "logic_cipher_fol.py": {
+      "sha256": "b89414e759e4b753b21b0e09c808d71b0dfed2adad199e11851f6785198fd20f",
+      "size_bytes": 19665
+    }
+  },
+  "parent_archives": {
+    "calculation": "2e22e1c90aa14a0a793b15dc4cd30448033b44d398d0cf04d0bbb075b8e7d1c0",
+    "logic": "134d43b40d2da048756cf1183f40cedf7f42ba58a55519e9e25f0cde219fe4d1"
+  },
+  "schema": "MATH_ENGINE_COMPACT_PARENT_PIN_V1",
+  "source_pins_sha256": "f86fa805dced5dd98156ec41e14b30c6452fad60e4b6a36eebf3f240c4c36806"
+}

@@ -1,0 +1,29 @@
+{
+  "schema": "MATH_ENGINE_LEAN4_MATHLIB_PINS_V1",
+  "toolchain": "leanprover/lean4:v4.37.0-rc1",
+  "lean_archive": {
+    "library_file": "lean4-master.zip",
+    "bytes": 103220539,
+    "sha256": "5ec73ddc65be32b698ad0880593c610b132919e1c888541fa9b87b4ddb375a7f",
+    "kind": "moving_master_source_snapshot_not_matching_compiler"
+  },
+  "mathlib_archive": {
+    "library_file": "mathlib4-master.zip",
+    "bytes": 31021089,
+    "sha256": "f88bf7556799652abc6aea9ae2721929ead98fac6a3925362af5c1a5a5370345",
+    "kind": "source_snapshot_no_olean_cache",
+    "dependencies": "the exact lake-manifest.json dependencies; not contained in the source zip"
+  },
+  "mathlib_files": {
+    "lean-toolchain": "f11739c25d1640e2b3fda8a98af6d64e97d7b2b1c99840535587a9079b3afee7",
+    "lakefile.lean": "a5504531c25f8914a70594a13ed300cc7314d6d63fce4ecacf25b8101da4c065",
+    "lake-manifest.json": "d6f6b1f7b962b5cc33dae01a33cbf4d88f2527a371bf58e8f331069d8533def3"
+  },
+  "expected_lean_release": {
+    "version": "v4.37.0-rc1",
+    "linux_x86_64_archive": "lean-4.37.0-rc1-linux.tar.zst",
+    "sha256": "2e1bbb832870bb81b7131cb70b13aec2cc7ed9f22e2bdbb236b86076ae20382d",
+    "official_url": "https://github.com/leanprover/lean4/releases/download/v4.37.0-rc1/lean-4.37.0-rc1-linux.tar.zst"
+  },
+  "semantics": "Lean proof export from independently replayed exact real-polynomial identity/invariant; external kernel certification NOT established without matching executable and complete dependency artifacts"
+}

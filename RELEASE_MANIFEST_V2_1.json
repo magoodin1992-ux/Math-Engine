@@ -1,0 +1,1271 @@
+{
+  "built_utc": "2026-12-05T21:34:27Z",
+  "file_count": 252,
+  "files": [
+    {
+      "bytes": 2586,
+      "path": "AGENTS.md",
+      "sha256": "f8e02ffdc98a10b1c3b1d66f9d4f4ab26805cd99f274923bd0ac10f1918f4e41"
+    },
+    {
+      "bytes": 7551,
+      "path": "BENCHMARK_AND_AUDIT_REPORT.md",
+      "sha256": "8720d8519b674645ff50cf9eb700805d53acefdc98b68320023e96d27c9ee0e3"
+    },
+    {
+      "bytes": 960,
+      "path": "CLAUDE.md",
+      "sha256": "6494e0ffb6e68ce7b09b1eeb871c94929f536bb4135d900eed40ac01e12ae00a"
+    },
+    {
+      "bytes": 166,
+      "path": "crates/me_fast_kernel/Cargo.lock",
+      "sha256": "cbd43199a108c1fc4d47b1589701d8b39a40953b103fdb857cc4dcbaa4264b8c"
+    },
+    {
+      "bytes": 268,
+      "path": "crates/me_fast_kernel/Cargo.toml",
+      "sha256": "05b22d8a82bac32c0b228d3c8dd54a502eddf0334c1c19905fb96aa698729b62"
+    },
+    {
+      "bytes": 9763,
+      "path": "crates/me_fast_kernel/src/ball.rs",
+      "sha256": "8b9bb51c91d22e97ce73069b5893571ab5a858b1c67be2b91b96d6a519df38d4"
+    },
+    {
+      "bytes": 20481,
+      "path": "crates/me_fast_kernel/src/bigint.rs",
+      "sha256": "cd7b5c001818991b1c704d7c05ec99f5480b72a786c7df6389bca8786e26821d"
+    },
+    {
+      "bytes": 48600,
+      "path": "crates/me_fast_kernel/src/cad.rs",
+      "sha256": "820db137c56469b63b9231eef5b3614951eedc2a82f7fd54b916b5bd6a3153d9"
+    },
+    {
+      "bytes": 39060,
+      "path": "crates/me_fast_kernel/src/ibp.rs",
+      "sha256": "2b7d229b0ed4edeab8ce2ac43a8d7a717a1d56e4180846cb0f70cc2a0307bcd1"
+    },
+    {
+      "bytes": 9310,
+      "path": "crates/me_fast_kernel/src/json.rs",
+      "sha256": "1a79e1110a0228b748ed07ece133eba3e10979cfb5860b24cb82b12be97b0a70"
+    },
+    {
+      "bytes": 11799,
+      "path": "crates/me_fast_kernel/src/main.rs",
+      "sha256": "2096eac701571225b7e1be66e58a674d198a41327d3ff8aaa324a582bb85316d"
+    },
+    {
+      "bytes": 21317,
+      "path": "crates/me_fast_kernel/src/poly.rs",
+      "sha256": "a62f662de79c78bef392c5081bc19721f8fa013437f35a07d854dd1e9af1181a"
+    },
+    {
+      "bytes": 59621,
+      "path": "crates/me_fast_kernel/src/presburger.rs",
+      "sha256": "e89cb73827968c2eb2da2bf398fd810301dabe797dfe8fd26d9614a04e2bdfeb"
+    },
+    {
+      "bytes": 12027,
+      "path": "crates/me_fast_kernel/src/qsim.rs",
+      "sha256": "affb3d5bf21a0d359bd014877fc8f6b6db50bf0e5b363513c788ee911e8ee83d"
+    },
+    {
+      "bytes": 27597,
+      "path": "crates/me_fast_kernel/src/sos.rs",
+      "sha256": "7961d2b108f0536e899c8268fa8d748e41466e17f57920396121dd1f00111b6c"
+    },
+    {
+      "bytes": 37464,
+      "path": "crates/me_fast_kernel/src/taylor_model.rs",
+      "sha256": "f9bc65598bb831410d1492c418894601a78a38c7b52c9af8daf3cf5b4ab5ee23"
+    },
+    {
+      "bytes": 1525993,
+      "path": "crates/me_fast_kernel/target/release/me_fast_kernel.exe",
+      "sha256": "42b5f45f24ada7f88bf53a910aadbb55c79501e85df59206336c98b3ea211f4d"
+    },
+    {
+      "bytes": 5785,
+      "path": "engine/ARTIFACT_FILING_POLICY.md",
+      "sha256": "94036d8a040e2e7388e04a2099674ba207ad40c3f198560357e02818e31ae5df"
+    },
+    {
+      "bytes": 1028,
+      "path": "engine/benchmarks/qsim_lean4_exports/qsim_pauli_100q_symplectic.lean",
+      "sha256": "3096d9e3f666357826e7287ca2a65b7fc6c5064de20ac391a38d1aa0ec7a9b30"
+    },
+    {
+      "bytes": 8152,
+      "path": "engine/benchmarks/qsim_lean4_exports/qsim_prop_100q_enclosure.lean",
+      "sha256": "3c238b461e50150c87f753d64cd961482cbb1fc3aec7e221b41b49edffe598bf"
+    },
+    {
+      "bytes": 15640,
+      "path": "engine/benchmarks/qsim_lean4_exports/qsim_trotter_100q_bounds.lean",
+      "sha256": "782e9368ab132fe952024190ea4d8707f77b2f0500005bc492f4149441d69521"
+    },
+    {
+      "bytes": 10654,
+      "path": "engine/benchmarks/run_banana4_killer_demo.py",
+      "sha256": "edec0b605beaacde55eac109b249adf3d18f10368f948e94ad7cc35da57a0846"
+    },
+    {
+      "bytes": 1017,
+      "path": "engine/clients/e01_node_client.mjs",
+      "sha256": "bd666c222a94eaf5184916ff6a8197b7830eac051ff411dbcd4c35a7041f9db6"
+    },
+    {
+      "bytes": 1156,
+      "path": "engine/clients/e01_python_client.py",
+      "sha256": "47e9af0d6edea12c49adc520b668db2019915c40e467313efe85049f0979e4eb"
+    },
+    {
+      "bytes": 995,
+      "path": "engine/clients/e02_node_client.mjs",
+      "sha256": "fcf038150030ec1349b64ae0ae51a7764232cf4e74cd7283f4f67034f02f16e3"
+    },
+    {
+      "bytes": 1163,
+      "path": "engine/clients/e02_python_client.py",
+      "sha256": "9d2229d54689ce4e178fbdf9da9bceb2ad5fcea570f74c4144ba9c02fac26d6a"
+    },
+    {
+      "bytes": 1113,
+      "path": "engine/clients/e03_node_client.mjs",
+      "sha256": "eb4e63c484f6649cb01953dfb3d2eec87fb19e483256d929ab7f4a7dc1b0a1ba"
+    },
+    {
+      "bytes": 1833,
+      "path": "engine/clients/e03_python_client.py",
+      "sha256": "38abf65ebda3eee8b00500e1845c643bdd4265676a2b8b8da1d53c463cadcb9b"
+    },
+    {
+      "bytes": 1559,
+      "path": "engine/clients/e04_node_cli_client.mjs",
+      "sha256": "27ec72c866f9aec9b4fa163d86fe9713d123a0a776cc0d85119f7ba822b42f97"
+    },
+    {
+      "bytes": 1397,
+      "path": "engine/clients/e04_node_client.mjs",
+      "sha256": "771f2e029375905bb7d8e8949d23ae9ce3b349554d21951ab9877daaee084722"
+    },
+    {
+      "bytes": 1597,
+      "path": "engine/clients/e04_python_cli_client.py",
+      "sha256": "98b067982e6ed551aec33eda7ed1fda452e3d69c63378c9f750cac26f13a8369"
+    },
+    {
+      "bytes": 2156,
+      "path": "engine/clients/e04_python_client.py",
+      "sha256": "aa2640676ce3c47223c47d9b84319b0011e83ea22a630125d3c0d90a504e66b2"
+    },
+    {
+      "bytes": 1997,
+      "path": "engine/clients/e31_node_client.mjs",
+      "sha256": "d9949bdfbf5b7ffeb66dc2ed9fa996102a3094720f30d80c03ed4500d89c98d3"
+    },
+    {
+      "bytes": 1390,
+      "path": "engine/clients/independent_node_client.mjs",
+      "sha256": "4010afa4b49c7c34010f15318162bd119ca0dc9927dfd63c558efb8210259f3d"
+    },
+    {
+      "bytes": 1580,
+      "path": "engine/clients/independent_python_client.py",
+      "sha256": "7d2041d4e86dae02243dd7cc3dde72ce7f073f4d9fb877bf06196876a489f32c"
+    },
+    {
+      "bytes": 12288,
+      "path": "engine/knowledge/MATH_ENGINE_E04_TACTICS.sqlite",
+      "sha256": "32198c45d1873feabdf20c239c7a6e5bbd8f5a862ce03f4b0950ee12d11c3cc2"
+    },
+    {
+      "bytes": 40960,
+      "path": "engine/knowledge/MATH_ENGINE_E06_METHODS.sqlite",
+      "sha256": "e815f96d36923b123be886f9681293654fd4d86ce64821db414a45a16f469936"
+    },
+    {
+      "bytes": 36864,
+      "path": "engine/knowledge/MATH_ENGINE_E08_SOURCES.sqlite",
+      "sha256": "53ec5a79abb6d57763d62c0100fc137e9fce66d6db2dab0b61ce16519a1363f8"
+    },
+    {
+      "bytes": 69602,
+      "path": "engine/knowledge/MATH_ENGINE_E09_V01_COVERAGE.json",
+      "sha256": "d3a39befb6c396c00208a041bf911d0aac10ebacadee260bf5ee1ae7c072589d"
+    },
+    {
+      "bytes": 756,
+      "path": "engine/knowledge/MATH_ENGINE_F06_METHOD_SCHEMAS_V1.json",
+      "sha256": "5504fcc26fac499cafead0bbf4c0ab214c4af81d27655d7e835fc38e0eadb6e5"
+    },
+    {
+      "bytes": 17363,
+      "path": "engine/knowledge/MATH_ENGINE_FAMILY_CATALOG.json",
+      "sha256": "1db15bdcc45d842a64a732cfe60cc00b5f9329ab21d7ed2a11ca456c28fdaa7c"
+    },
+    {
+      "bytes": 1492,
+      "path": "engine/knowledge/MATH_ENGINE_LEAN4_MATHLIB_PINS_V1.json",
+      "sha256": "f3e1f0bf30daf900a0413e95c2a0deb9e48575509bb1baabadb609b796fc7d2b"
+    },
+    {
+      "bytes": 139264,
+      "path": "engine/knowledge/MATH_ENGINE_LEARNING.sqlite",
+      "sha256": "98738096984e7342e678d91771109be8a7008e764ecd895258f5bd6dddc713bc"
+    },
+    {
+      "bytes": 77824,
+      "path": "engine/knowledge/MATH_ENGINE_METHODS.sqlite",
+      "sha256": "6f3172fe2bf7bffe3fc4d24cd7869419f55d101e9fd6149137609ce08d94a0a8"
+    },
+    {
+      "bytes": 3969024,
+      "path": "engine/knowledge/MATH_ENGINE_MSC2020.sqlite",
+      "sha256": "71ed350acfcbede204b662a7f7336c3a072a95df2ab7e699468913f2a779ee6b"
+    },
+    {
+      "bytes": 25219,
+      "path": "engine/knowledge/MATH_ENGINE_QA04A_REGISTERED_ARITHMETIC_THEOREMS_V1.json",
+      "sha256": "b1697583dce5241110c9ebd928cd77804d512fe79460ecd63fe87f711e61a994"
+    },
+    {
+      "bytes": 565248,
+      "path": "engine/knowledge/MATH_ENGINE_SHARED_LEDGER.sqlite",
+      "sha256": "24bfbfb7ff6f24ad855f98509f42abb00f92dd2970ed7803de935772ceabef75"
+    },
+    {
+      "bytes": 18009,
+      "path": "engine/knowledge/MATH_ENGINE_THEOREM_GRAPH_V1.json",
+      "sha256": "9abd32e80d033cfd6c59c9dd19f18ddb440b22220edb41d4a4b1509d8e9bda5d"
+    },
+    {
+      "bytes": 3474,
+      "path": "engine/knowledge/MATH_ENGINE_THEORY_CATALOG.json",
+      "sha256": "6b74a72937fe7b21194e2857a6ebb3405115cde46e752702996f24ce98688946"
+    },
+    {
+      "bytes": 15989,
+      "path": "engine/math_arithmetic_goal_reduction.py",
+      "sha256": "8ab19b8a3a3ffbf4d06dadf0a1ecd500ec93d3f6243faeea875b799f2414e33e"
+    },
+    {
+      "bytes": 26483,
+      "path": "engine/math_arithmetic_proof.py",
+      "sha256": "881eda41e0faed56166251b0d65c93be91bbbf0603a73b8ae2036eac5f2681fe"
+    },
+    {
+      "bytes": 10944,
+      "path": "engine/math_arithmetic_reasoning_graph.py",
+      "sha256": "d7be91553a86b64e75db0629d619c6530a943dc6c705a9beaed247922069c409"
+    },
+    {
+      "bytes": 8708,
+      "path": "engine/math_arithmetic_refutation.py",
+      "sha256": "cc4bd7de081d13973b201d58faf901ce169a28b82337c6238514ad8aac450a7a"
+    },
+    {
+      "bytes": 28400,
+      "path": "engine/math_arithmetic_semantics.py",
+      "sha256": "6352caabda6cd61f4b88ed9c4989d207d0b853258907a8fb1f2ee46c5f9efd37"
+    },
+    {
+      "bytes": 6344,
+      "path": "engine/math_arithmetic_sequent.py",
+      "sha256": "26ed0be1322507970fa5848dd0c02ac4bbc444ba25f97dc32bde9a08eec315e0"
+    },
+    {
+      "bytes": 8519,
+      "path": "engine/math_arithmetic_theorem_graph.py",
+      "sha256": "888db0706ad4c681c402e722f1ac75d30168dac8bd69cf556239439ebfcef3bc"
+    },
+    {
+      "bytes": 3325,
+      "path": "engine/math_cipher/__init__.py",
+      "sha256": "294ddec517327ec5be72651862f2ccd1a3dda8259ffa3b5528c069b66697fe8f"
+    },
+    {
+      "bytes": 14179,
+      "path": "engine/math_cipher/broad_math.py",
+      "sha256": "04af7faa63319043782763f85de351bdb2822069b1927025ed6c17609cc95b45"
+    },
+    {
+      "bytes": 9329,
+      "path": "engine/math_cipher/broad_replay.py",
+      "sha256": "ef5f59638102bdba41afd08ae69f20144b8e689dcfabce6fa856bea0d4df88ac"
+    },
+    {
+      "bytes": 39579,
+      "path": "engine/math_cipher/cad_real_qe_checker.py",
+      "sha256": "118b875fa96a9b369675998aa4026827edbbb1e6a4382d78309cde7438a51360"
+    },
+    {
+      "bytes": 9127,
+      "path": "engine/math_cipher/capability_registry.py",
+      "sha256": "dbea716f6e2c19cdbbbc956ac39c7b1ea4b3593bfd0aa22f9562304a77793d80"
+    },
+    {
+      "bytes": 4482,
+      "path": "engine/math_cipher/compact_parent_runtime.py",
+      "sha256": "e1052dd6190e737d0cf323f5a89796890dab1c66edfd0ee85e4fdcd5525cce32"
+    },
+    {
+      "bytes": 11098,
+      "path": "engine/math_cipher/composition.py",
+      "sha256": "acdda578850201b7cb11afccf61494635f7a77fa19c8f77cb59c8b9dce1bcb91"
+    },
+    {
+      "bytes": 25490,
+      "path": "engine/math_cipher/core.py",
+      "sha256": "fcafab81cc819a882d18e56f0a6103509e9048105fbad1e03a9c8cfd933a2dd0"
+    },
+    {
+      "bytes": 9431,
+      "path": "engine/math_cipher/countermodel_hunt_checker.py",
+      "sha256": "5567dd015cbd99fd11432e7db13dd17e3a3888b8edca4d51c89e5d463e1e9222"
+    },
+    {
+      "bytes": 8378,
+      "path": "engine/math_cipher/countermodel_hunt_solver.py",
+      "sha256": "f0d703e64db6a01c46175e00891b8c9d5def6ffdd91cae9d7060b21e30f2a783"
+    },
+    {
+      "bytes": 14328,
+      "path": "engine/math_cipher/dyadic_ball_checker.py",
+      "sha256": "e3216b5952875d68091262a6bc435ebcaac5b42798976bcb4f256d861f6495f4"
+    },
+    {
+      "bytes": 17305,
+      "path": "engine/math_cipher/e01_reasoning.py",
+      "sha256": "637973415d78a1a29c9505ed827d3d41bff61da0bee12b5d1c524b071354173e"
+    },
+    {
+      "bytes": 7193,
+      "path": "engine/math_cipher/e01_secondary.py",
+      "sha256": "befa6fbdfa2ee74c0e2b0e04ab478e40735516d15c575b9ee3217e6a767f2076"
+    },
+    {
+      "bytes": 20688,
+      "path": "engine/math_cipher/e02_foundations.py",
+      "sha256": "ecfc09c02dcceb0847d2eb3ff1af1914f4c7325d2160a18d853a86d7cfe1edd7"
+    },
+    {
+      "bytes": 18390,
+      "path": "engine/math_cipher/e02_independent.py",
+      "sha256": "60f31911c8e27e852b152ff8c40cdc7ff90af78214e85032f791432082e1b0ed"
+    },
+    {
+      "bytes": 18766,
+      "path": "engine/math_cipher/e03_generalization.py",
+      "sha256": "646670d8649680763fdb52bb7c00da8cbfb52893f0c48c32bb976e8701afa32c"
+    },
+    {
+      "bytes": 2025,
+      "path": "engine/math_cipher/e04_countercheck.py",
+      "sha256": "62d18f23c70dd59a60d87d7072dd872a7a95addb85770241bb5e123639397454"
+    },
+    {
+      "bytes": 9329,
+      "path": "engine/math_cipher/e04_frontier.py",
+      "sha256": "308d324c3a2df882122a424571f89f57c593b538274ab79324bd40768893325d"
+    },
+    {
+      "bytes": 4453,
+      "path": "engine/math_cipher/e04_methods.py",
+      "sha256": "4c0dfe6f77b5fa2a89aea58b09cc27da1141eb62923630b2e843393abf250b34"
+    },
+    {
+      "bytes": 7026,
+      "path": "engine/math_cipher/e04_models.py",
+      "sha256": "04dc30e4e51055b2c4e526e41fd1ba7c631e254584304eb43058573447306bf3"
+    },
+    {
+      "bytes": 6332,
+      "path": "engine/math_cipher/e04_search.py",
+      "sha256": "1c8cc9f632b229d42de83e46b1f3a0c7b895280bd1fba6f57c37a1a5e501ea17"
+    },
+    {
+      "bytes": 14489,
+      "path": "engine/math_cipher/e05_algorithms.py",
+      "sha256": "f30d77ad93262822ea9ff42584da18a5d6aa6a20a02bb102322d923f0290b1d1"
+    },
+    {
+      "bytes": 1447,
+      "path": "engine/math_cipher/e05_frontier.py",
+      "sha256": "6d2a0cbc0dd46db62e77097f0e4d0c4c12f9df56d6732e09d7e4e2713b25f162"
+    },
+    {
+      "bytes": 12052,
+      "path": "engine/math_cipher/e05_replay.py",
+      "sha256": "e0dfb80d776d9d624e2a4b0950c3ff03c1476239b0ed228b7280d0c07dbc3750"
+    },
+    {
+      "bytes": 3742,
+      "path": "engine/math_cipher/e06_boundaries.py",
+      "sha256": "94935ebbe0f93f7201e324c4d082eb9285c7c190740287f320e5006f98cae2bd"
+    },
+    {
+      "bytes": 11176,
+      "path": "engine/math_cipher/e06_discovery.py",
+      "sha256": "ccb8b6a14681c70e6b18f680ba5f5f2d69d54979114b2bea19a5b0eec901fe4d"
+    },
+    {
+      "bytes": 5104,
+      "path": "engine/math_cipher/e06_methods.py",
+      "sha256": "8b33e403f4fe2dc087a85c690f05089ca1c987da27e23e737d0b5141f767e3c1"
+    },
+    {
+      "bytes": 11333,
+      "path": "engine/math_cipher/e06_replay.py",
+      "sha256": "224f736ac73c14e10ff2706fa99f2f502114d322acc82ed1d7df41bca0a0d622"
+    },
+    {
+      "bytes": 10861,
+      "path": "engine/math_cipher/e07_replay.py",
+      "sha256": "64c88c3bc42fbdd43cda598374fca2e47cca40b1988c3c9efc6c47888bbd6817"
+    },
+    {
+      "bytes": 10690,
+      "path": "engine/math_cipher/e07_transport.py",
+      "sha256": "b0d2c753941af4b937f4ffb77c9caa7177a7155868a4d47ba51a6f63c71bb5db"
+    },
+    {
+      "bytes": 11735,
+      "path": "engine/math_cipher/e08_sources.py",
+      "sha256": "4c30acba65a1366503719ea54405e42619515537f998a83b832eac535375868a"
+    },
+    {
+      "bytes": 5657,
+      "path": "engine/math_cipher/e09_portable.py",
+      "sha256": "27bb44fee0226084a41fea42cc68db681a25cf7ab5c74d9f6a35f462d86dcf4d"
+    },
+    {
+      "bytes": 23501,
+      "path": "engine/math_cipher/e10_e11_msc.py",
+      "sha256": "2f707679ac8ba90c85d21185cdafb9b8cfa3dda1d199d7e32ab84e0c750e3bcc"
+    },
+    {
+      "bytes": 4648,
+      "path": "engine/math_cipher/e10_e11_source.py",
+      "sha256": "2cca3b5e0833c33318ad465b1705885022301c666df1fa57c73ae06241fcd0a9"
+    },
+    {
+      "bytes": 3045,
+      "path": "engine/math_cipher/e10_pedagogy.py",
+      "sha256": "8c5c59f4ea83c2111c8b5431b36768b4474ad2b79fc199e1ba523f29fa3eefc3"
+    },
+    {
+      "bytes": 17077,
+      "path": "engine/math_cipher/e12_e14_replay.py",
+      "sha256": "f43b91e197dd737362e40850be546ec1da94529d3de43d9a763f9a823c7cf88d"
+    },
+    {
+      "bytes": 16549,
+      "path": "engine/math_cipher/e12_e14_solver.py",
+      "sha256": "cd6307c9992fc54bbf338ef2f5eb51293a9112fed5790a8d12db906defdf7110"
+    },
+    {
+      "bytes": 15717,
+      "path": "engine/math_cipher/e15_e17_replay.py",
+      "sha256": "1306dafab121eff94cb9125367a3a9c336fe3a7321817bba88b3fb6cc523e86d"
+    },
+    {
+      "bytes": 17148,
+      "path": "engine/math_cipher/e15_e17_solver.py",
+      "sha256": "01db961a9b304e19e04dde6c521080829d39605bf59eeba0b6ab76ed49bd31f0"
+    },
+    {
+      "bytes": 17226,
+      "path": "engine/math_cipher/e18_e22_replay.py",
+      "sha256": "9c4791846c0dbbecc53a83b7595ed8dbf60a63df34add6183f187ff6614166f3"
+    },
+    {
+      "bytes": 22114,
+      "path": "engine/math_cipher/e18_e22_solver.py",
+      "sha256": "b4d5cc7c98dead4100ea6bbe9033c3b3ee1887e80e79b011f49473b046b185f2"
+    },
+    {
+      "bytes": 13804,
+      "path": "engine/math_cipher/e23_e27_replay.py",
+      "sha256": "05d9b57657e6ba1b35037b6e37f83adea701f3347e49926d53c6c3f5ec50839a"
+    },
+    {
+      "bytes": 17469,
+      "path": "engine/math_cipher/e23_e27_solver.py",
+      "sha256": "c7198e0f034636046db2df816457d423191761055a9d51ba4c28d08cbe969ac9"
+    },
+    {
+      "bytes": 16199,
+      "path": "engine/math_cipher/e28_e30_replay.py",
+      "sha256": "6956f5f38e0d9877dd7c6de9667907f9361cae38edd4eb3f5cbfe65edbbaa1f9"
+    },
+    {
+      "bytes": 17778,
+      "path": "engine/math_cipher/e28_e30_solver.py",
+      "sha256": "efcaae5a85ac274e4366dd061375f1f303f1dcc91343554b7f04cf2bbaeb9df2"
+    },
+    {
+      "bytes": 1078,
+      "path": "engine/math_cipher/e31_client_cli.py",
+      "sha256": "5363c02a62317db3ec55b89530952ca2d566be55fbb2db0357166c81195b75a3"
+    },
+    {
+      "bytes": 6793,
+      "path": "engine/math_cipher/e31_cross_replay.py",
+      "sha256": "1462200c7b781e6c8f5c4bc4658de31e9ae0f6c1a72ed9d4650a8a1976698818"
+    },
+    {
+      "bytes": 7771,
+      "path": "engine/math_cipher/e31_cross_solver.py",
+      "sha256": "0cf02e66745294ef36d12759e8afebd8fdd00813722e89ecfc3e2901374397af"
+    },
+    {
+      "bytes": 3786,
+      "path": "engine/math_cipher/e31_portable.py",
+      "sha256": "4b8dd32f7decd0bea5e01df686c2583ab33e13e0c8746a5921d8aaa73415640d"
+    },
+    {
+      "bytes": 11156,
+      "path": "engine/math_cipher/e32_audit.py",
+      "sha256": "1daa867bc016ceb1343b8faa55ce520cc158d5b66c853e113c3fa815b3206338"
+    },
+    {
+      "bytes": 21108,
+      "path": "engine/math_cipher/epistemic_bridge.py",
+      "sha256": "20fa56bb21dcb53754ecd91333a82a8b77b35c6823a6008e31243923d94eee6d"
+    },
+    {
+      "bytes": 12069,
+      "path": "engine/math_cipher/extension_loader.py",
+      "sha256": "ef9ecb1ac298c6190689be54e5488bc314fe26d6a85ef2111eab7611c7e49126"
+    },
+    {
+      "bytes": 13723,
+      "path": "engine/math_cipher/family_capabilities.py",
+      "sha256": "aabe04df76bef31ee99f036f0f05c48859c37b137c6481adbc0a1f16d07ae2ba"
+    },
+    {
+      "bytes": 9664,
+      "path": "engine/math_cipher/fast_kernel_bridge.py",
+      "sha256": "fc5fb737c2ed054f77d6e26cca02283f82efd353c2a814723869bf9200aabc62"
+    },
+    {
+      "bytes": 7318,
+      "path": "engine/math_cipher/geometry_knowledge.py",
+      "sha256": "c1eee59e89e5605a0978d85664fb83f0b95df7791201df78bc3b25826ceb7d0e"
+    },
+    {
+      "bytes": 15828,
+      "path": "engine/math_cipher/goal_synthesis.py",
+      "sha256": "ea2423147c207239ba5e44c3e07b5712c410ed66eac3b247c087b9d6f76c2ce9"
+    },
+    {
+      "bytes": 23660,
+      "path": "engine/math_cipher/integer_exact_extensions.py",
+      "sha256": "4f65127057b4b1bd7994edd913efd1d4333c2f7e4c9bb9e8a586e3b6358c279e"
+    },
+    {
+      "bytes": 137668,
+      "path": "engine/math_cipher/integer_research.py",
+      "sha256": "13c203745d9439821c85446bd2a48fc7d53d4b6e8b342c565121050466458cc1"
+    },
+    {
+      "bytes": 7545,
+      "path": "engine/math_cipher/kernel_knowledge.py",
+      "sha256": "5260a62f0955eb45b30a29ad70140ef86b7aeff9777b3323068795b0db44576d"
+    },
+    {
+      "bytes": 11375,
+      "path": "engine/math_cipher/knowledge.py",
+      "sha256": "82c69c7da31b05ec189062983ec6ae8632f338d91e6c9eb366f898951189ebdf"
+    },
+    {
+      "bytes": 4070,
+      "path": "engine/math_cipher/laporta_baikov_bridge.py",
+      "sha256": "74798929a6451db58f9d8a3e0324faf56a62064acae91765a9661d38d1587242"
+    },
+    {
+      "bytes": 18163,
+      "path": "engine/math_cipher/laporta_baikov_checker.py",
+      "sha256": "29101cbaaf127abbbf828718ba119b8f9e43733ece74b1af3c0e1131928a3802"
+    },
+    {
+      "bytes": 8238,
+      "path": "engine/math_cipher/lattice_lll_checker.py",
+      "sha256": "ceb9adc9171d27f84a8474d6bb5e780c50e59b2bd3838b99af036209e10a3213"
+    },
+    {
+      "bytes": 6421,
+      "path": "engine/math_cipher/lattice_lll_solver.py",
+      "sha256": "9463209901c7cd13ed0686422bee2721bec8326f367c57aca9b8f40db2c8c012"
+    },
+    {
+      "bytes": 43086,
+      "path": "engine/math_cipher/lean4_v2_bridge.py",
+      "sha256": "f0f3d0449fa855223216ab95259f830117b4a489d780291802b7b8b98c74018c"
+    },
+    {
+      "bytes": 12970,
+      "path": "engine/math_cipher/linear_constraints.py",
+      "sha256": "cb8d9ba36bbf6df32c7d8effb688547ea853a6b355c7c6fe5c13844c9b119f3f"
+    },
+    {
+      "bytes": 32965,
+      "path": "engine/math_cipher/math_dsl_router.py",
+      "sha256": "87fa389795f2f0cfd612c12ea47b2a5e4ef40dfa4c3fd213e782c91b69560a6c"
+    },
+    {
+      "bytes": 14047,
+      "path": "engine/math_cipher/math_qsim.py",
+      "sha256": "3950a43820323cb6e7b2d47f938fe8348209cf3fc623e9ce7c7d6efe36456b80"
+    },
+    {
+      "bytes": 24337,
+      "path": "engine/math_cipher/method_learning.py",
+      "sha256": "198053495a87ebd807630f6a7e470b540e04b276d3adf6da21d811c91d63adc0"
+    },
+    {
+      "bytes": 19172,
+      "path": "engine/math_cipher/modern_capabilities.py",
+      "sha256": "dd2b82ea14262cf4330be5a5444436f3a1b9340b82c90a10e34a07383425fe8a"
+    },
+    {
+      "bytes": 33050,
+      "path": "engine/math_cipher/native_brain.py",
+      "sha256": "708dc81a9b9b5509640f35296c33d1e4777fe54329164d4e7a39267a1bba7dc8"
+    },
+    {
+      "bytes": 3585,
+      "path": "engine/math_cipher/native_resources.py",
+      "sha256": "3fdc5c667548daafbe93eeffb0ac0b5532c84645993661bceb26460161046a4f"
+    },
+    {
+      "bytes": 11228,
+      "path": "engine/math_cipher/operand_resolution.py",
+      "sha256": "a0fcf0ce5fea10df855d099f5295c96ee697ce56216e9519e1d76888904276a1"
+    },
+    {
+      "bytes": 4980,
+      "path": "engine/math_cipher/parent_runtime.py",
+      "sha256": "c9d47d68147bb1547fc15f0178f924f55e1edbaa08acaf901a9c1dc45978be76"
+    },
+    {
+      "bytes": 7556,
+      "path": "engine/math_cipher/pillar_a_ext_bridge.py",
+      "sha256": "0a6d6acd591521de0593cde850aa2535677092ae8ed3d1e1cf8a59d688f8fae3"
+    },
+    {
+      "bytes": 15614,
+      "path": "engine/math_cipher/planner.py",
+      "sha256": "a482e72fd41bedcda17f9bad3bb06eced708f13346d626545d25c5091b412071"
+    },
+    {
+      "bytes": 20887,
+      "path": "engine/math_cipher/poly_syzygy_checker.py",
+      "sha256": "0a5ab0d7f9701e3fdf1f9cc533af307643a3df3bb982273c95bd707910003fcb"
+    },
+    {
+      "bytes": 5568,
+      "path": "engine/math_cipher/polynomial_sign.py",
+      "sha256": "761a303b88522c10f798b00ec716a0a06dcf45a80f27035a39ee9862125760d7"
+    },
+    {
+      "bytes": 22623,
+      "path": "engine/math_cipher/presburger_witness_bridge.py",
+      "sha256": "35f7761e70f9d58915d7821063d88878acd43b10d898de178f976e0017634833"
+    },
+    {
+      "bytes": 28484,
+      "path": "engine/math_cipher/presburger_witness_checker.py",
+      "sha256": "b3a7a6280c05205f46494b78ced896accfe57fedf8a6c94e4e5e5dd1f4742a5e"
+    },
+    {
+      "bytes": 22244,
+      "path": "engine/math_cipher/probability_kernels.py",
+      "sha256": "35da5c37b2560d714196f228d3fad58a4c25fb2b46d7396ad459a144c29b88d1"
+    },
+    {
+      "bytes": 19030,
+      "path": "engine/math_cipher/qsim_dla.py",
+      "sha256": "e259cd73134b53af46c6da4ac03662ee39fa26376a81e4540cd44afdafd6931e"
+    },
+    {
+      "bytes": 32151,
+      "path": "engine/math_cipher/qsim_pauli.py",
+      "sha256": "1fc9280a3a6a1e0ec64ec18abaa40f5f7d85a4a2c9691eb3b69d82b3fe8e105b"
+    },
+    {
+      "bytes": 31493,
+      "path": "engine/math_cipher/qsim_propagate.py",
+      "sha256": "6d0d98f38cd2d2110ce22d9e37bd4effc31c7cea961f1643e146249913c87804"
+    },
+    {
+      "bytes": 56623,
+      "path": "engine/math_cipher/qsim_replay.py",
+      "sha256": "63955968589613a186c3eff46f01a31cea78852ed8c1598fd4e1f5fa51fd7990"
+    },
+    {
+      "bytes": 12721,
+      "path": "engine/math_cipher/qsim_trotter.py",
+      "sha256": "42a7d8cd6c1add284c8c7836de4c0ba7e08da6f90e6bb12f0eb07153f94ab91c"
+    },
+    {
+      "bytes": 6799,
+      "path": "engine/math_cipher/recurrence_gf_checker.py",
+      "sha256": "f8a6c8f16cf7a5262b1172a4a6a638513f557011a845622224d621af3d391bb7"
+    },
+    {
+      "bytes": 4292,
+      "path": "engine/math_cipher/recurrence_gf_solver.py",
+      "sha256": "9c6b686b6ca88bb6c469d70915fcd01afa121c796aff38b993fb3f51451c6737"
+    },
+    {
+      "bytes": 16494,
+      "path": "engine/math_cipher/refinement.py",
+      "sha256": "ecad67cce95e7efe413532a2c7d611f2f5d1913cd77fbc3f2a3c0ebe732573db"
+    },
+    {
+      "bytes": 9882,
+      "path": "engine/math_cipher/refinement_ledger.py",
+      "sha256": "d2f1817e1c70bc2d68823576f7efb1d901415997d8c124660b5a6e93a3844473"
+    },
+    {
+      "bytes": 29889,
+      "path": "engine/math_cipher/research_goal.py",
+      "sha256": "de394ca2d1969b7af4336dc8f005bb98dacae5a6b108e8123912c9323af22891"
+    },
+    {
+      "bytes": 13733,
+      "path": "engine/math_cipher/shared_execution.py",
+      "sha256": "fc022aef14ee2ea3c6f3a8470a3815d8fcc70400cb5a54af0cef8ae7e60c9631"
+    },
+    {
+      "bytes": 26101,
+      "path": "engine/math_cipher/shared_ledger.py",
+      "sha256": "9d652766ff39d20771c57f7de5aa22b0e2d76045500484d460c98de42df6d85e"
+    },
+    {
+      "bytes": 26038,
+      "path": "engine/math_cipher/shared_nrh.py",
+      "sha256": "438b4921c32e65a9df07511f5292c8290192ca5f2731b6382ddab9616fed8db7"
+    },
+    {
+      "bytes": 22295,
+      "path": "engine/math_cipher/shared_replay.py",
+      "sha256": "ea43076b6e5b3f74593cd108b2ed0b2402309ac12486539b3cfd5db963970817"
+    },
+    {
+      "bytes": 11166,
+      "path": "engine/math_cipher/spectral_graph_checker.py",
+      "sha256": "33547bc49bdc447d515ea3b5b15f2657bac0488516eb94a5ba032bc59781817f"
+    },
+    {
+      "bytes": 8293,
+      "path": "engine/math_cipher/spectral_graph_solver.py",
+      "sha256": "321bb695f8e8dcd59ee9592687fd61059db23401b5871e8f182e51bb46ca37ae"
+    },
+    {
+      "bytes": 11337,
+      "path": "engine/math_cipher/sturm_roots_checker.py",
+      "sha256": "51f4630880489c09b9e3df81671d80d1de0e80056d3d260b6c0a00c6c327004e"
+    },
+    {
+      "bytes": 8146,
+      "path": "engine/math_cipher/sturm_roots_solver.py",
+      "sha256": "73c19462a9f343ebf131921684a4c90fe21e3d63984f6f72a995fc28c7633bf8"
+    },
+    {
+      "bytes": 2457,
+      "path": "engine/math_cipher/support.py",
+      "sha256": "b7cd251497d99af84029b656bed4df42d845c8f3938023a9c4c7d656ce158c83"
+    },
+    {
+      "bytes": 4033,
+      "path": "engine/math_cipher/taylor_model_bridge.py",
+      "sha256": "ba99d5b6510f1322228140bb4210df78c16cfc1fc773507b685640b498a2206f"
+    },
+    {
+      "bytes": 36569,
+      "path": "engine/math_cipher/taylor_model_checker.py",
+      "sha256": "7459a80d5b27fc5fbb4f17e2fa7aca5a8391d34f6b2fd41110f90070ade466e2"
+    },
+    {
+      "bytes": 23508,
+      "path": "engine/math_cipher/theorem_discovery.py",
+      "sha256": "8aa84bec207906cd90034d6dcf92e7791654927dcb3ed8af46b8bf6f80464471"
+    },
+    {
+      "bytes": 19443,
+      "path": "engine/math_cipher/theory_packs.py",
+      "sha256": "0e14336489c67e9237ce212974d8c1340ddc916034e353177634b84814c95ec0"
+    },
+    {
+      "bytes": 20264,
+      "path": "engine/math_cipher/umert_adapter.py",
+      "sha256": "9064e0f501491f9e7b888da94a43b663778cd4525674f9811a7c8642b64d1ba8"
+    },
+    {
+      "bytes": 2625,
+      "path": "engine/math_cipher/unified_proof_dag.py",
+      "sha256": "498d649ef79108227b05b73b7881e7f2cf6ab5ed7ab605109056f480ca5f48c4"
+    },
+    {
+      "bytes": 15997,
+      "path": "engine/math_cipher/unified_proof_dag_checker.py",
+      "sha256": "519ab30b55691f32d68b16ed0116983ab54c00a98db968eff77281dcb2380d2b"
+    },
+    {
+      "bytes": 22665,
+      "path": "engine/math_cipher/variational_geometry.py",
+      "sha256": "9033dfe6d659d72d5e339b54f082b3f3d1a2758640eaf61d069435a7920855d3"
+    },
+    {
+      "bytes": 8587,
+      "path": "engine/math_cipher/weighted_ibp.py",
+      "sha256": "68ec60007bee6c34d0e949eb5b91d0a636cfeaadfe3e76cf504040b32d82c462"
+    },
+    {
+      "bytes": 11356,
+      "path": "engine/math_cipher/weighted_ibp_checker.py",
+      "sha256": "8c244b5e2077b4294242c8e4915fd72922a924e937bce7a549920ca8ef6e13b5"
+    },
+    {
+      "bytes": 6541,
+      "path": "engine/math_constructive_induction.py",
+      "sha256": "aa8e8a46f0a5ef202cb3a7f79dc423b5056b5e95e95f866180a8149e2a0a1dab"
+    },
+    {
+      "bytes": 7880,
+      "path": "engine/math_constructive_induction_checker.py",
+      "sha256": "ec744ec8a4c7112e31fdf624e8cba8fc08d4270f1dd2b42abab227b51fe9a82e"
+    },
+    {
+      "bytes": 4976,
+      "path": "engine/math_constructive_induction_frontier.py",
+      "sha256": "97eff2b2e22425ba6dc6311bbde117282466f8cb57638e5dd093a9049b82e7ae"
+    },
+    {
+      "bytes": 6493,
+      "path": "engine/math_cross_theory_conjunction.py",
+      "sha256": "c2777c56f31f07f3b756d1f34e1ffb16b8d5d7f9f872f52a7b17e530532cf005"
+    },
+    {
+      "bytes": 10473,
+      "path": "engine/math_engine.py",
+      "sha256": "a10105a9939e7d3f90ff7bde64259875741d3eb7af97b2a5e46ab6192fe5a5e9"
+    },
+    {
+      "bytes": 18225,
+      "path": "engine/math_engine_cli.py",
+      "sha256": "db63fc9e36aa65a18d987cde15029a7411111d51b1bf8bf0dc422dd6ab19dbe8"
+    },
+    {
+      "bytes": 28249,
+      "path": "engine/math_engine_gateway.py",
+      "sha256": "076f5411ab79d68dee754943a649ec8837df60d8b2ee661a9569042945a9fcdd"
+    },
+    {
+      "bytes": 8528,
+      "path": "engine/math_generalization_audit.py",
+      "sha256": "73b3170def011db8eb7a4f01ec50cab0458f2aea0cc9d1ec6a68a60f2aa3dde5"
+    },
+    {
+      "bytes": 24733,
+      "path": "engine/math_goal_ir.py",
+      "sha256": "359295480c9b8377d671cc857cad8fb56d2f5fb09da147ea3d0bc5abac369aa4"
+    },
+    {
+      "bytes": 58542,
+      "path": "engine/math_goal_tool.py",
+      "sha256": "6bc53d0f3213e18e3a407244ba1f2ccc9b1c138c4c669311c003acc9a1b4ea17"
+    },
+    {
+      "bytes": 5611,
+      "path": "engine/math_inductive_research_frontier.py",
+      "sha256": "502b23ff9ec80a2847f432d2e084752c8a07c9e3aa5db131b1afd7d872cebeb6"
+    },
+    {
+      "bytes": 21349,
+      "path": "engine/math_lean_bridge.py",
+      "sha256": "624feda39f12c2fd129be7668a0062294cefd6ab19580a520f9ceb28cc8b2948"
+    },
+    {
+      "bytes": 4650,
+      "path": "engine/math_memory_guard.py",
+      "sha256": "627be6af21e48cd8f8fed202c8a03f2dc79adcf1131a42bcd3146ca44c5fc1f9"
+    },
+    {
+      "bytes": 8625,
+      "path": "engine/math_method_learning.py",
+      "sha256": "2c6de7892c17a4768db2078f2bf0b17143796ca805f7b1f7da95161a6500b050"
+    },
+    {
+      "bytes": 11712,
+      "path": "engine/math_method_synthesis.py",
+      "sha256": "59d730efd0ad8cb2fba10def03b84536996a85ea126b7835604435c8b2affb6e"
+    },
+    {
+      "bytes": 8397,
+      "path": "engine/math_nonlinear_affine_transport.py",
+      "sha256": "cb5f607be4fbaaf27d23017b2f3861606b0997266a9e9597e98fb2275eb4cfa1"
+    },
+    {
+      "bytes": 10438,
+      "path": "engine/math_nonlinear_quantified_bridge.py",
+      "sha256": "c20fae156c600486b2ef9cb16e34a12aa811cba898191c78446a516e4359d601"
+    },
+    {
+      "bytes": 10774,
+      "path": "engine/math_presburger_qe.py",
+      "sha256": "d010f881af7780d4337fae6b899f6e83626e9965112bb3d77cbeb25d4b507b3e"
+    },
+    {
+      "bytes": 13316,
+      "path": "engine/math_presburger_qe_checker.py",
+      "sha256": "f3dfbc52a454bb76a40b33e42e35c41d29b9fb94ba87e904a9c7ae8801d1612a"
+    },
+    {
+      "bytes": 16157,
+      "path": "engine/math_proof_dag.py",
+      "sha256": "8796a3bbfa6ddcf8f5151065e29586a6d3313259dcc4e7999b7419509ee92ef2"
+    },
+    {
+      "bytes": 6773,
+      "path": "engine/math_public_contract.py",
+      "sha256": "260e77ffb5da161f9be9c2e221cd7203116670de3ec70f3fc9e85fa3f4504a58"
+    },
+    {
+      "bytes": 10208,
+      "path": "engine/math_quantified_induction.py",
+      "sha256": "b2de0b536c94a724ec20a26c66e8451d46cb75b678acf2bebc6f07f3c49f1194"
+    },
+    {
+      "bytes": 5880,
+      "path": "engine/math_quantified_instance.py",
+      "sha256": "518a332e40ff21c9d8e3df57e94d4d1696b8d31b881881b147cbd743a4399efc"
+    },
+    {
+      "bytes": 7834,
+      "path": "engine/math_quantified_instance_checker.py",
+      "sha256": "4528d9dba2f37496377cd1dd74a244239da5ae316e18237979cd5da7b2583ab4"
+    },
+    {
+      "bytes": 6167,
+      "path": "engine/math_quantified_instance_frontier.py",
+      "sha256": "03244622e4a73980cd490dd1b9155e12ba5226b4ab574c5c68bffebd696aac15"
+    },
+    {
+      "bytes": 9333,
+      "path": "engine/math_quantified_research_frontier.py",
+      "sha256": "f38fd433b68a6d4859d38d9f459c9fbb4e8c1daf73b18cc67b0b687dfa748dce"
+    },
+    {
+      "bytes": 7711,
+      "path": "engine/math_quantified_witness.py",
+      "sha256": "d22cf29a3c88b5b54ef8df57b914763b38d604799aeb15a2cc4c8cfff41e74c0"
+    },
+    {
+      "bytes": 9409,
+      "path": "engine/math_quantified_witness_checker.py",
+      "sha256": "ba53a7fb2fe9e1ef8f14b353f082f8e77c3c1e36d3772bcd6e4382487722e834"
+    },
+    {
+      "bytes": 7156,
+      "path": "engine/math_rational_qe.py",
+      "sha256": "5815a227477c64dcb18c5540ff1653433ddfd56e06906f269e4db0860be75c1d"
+    },
+    {
+      "bytes": 9978,
+      "path": "engine/math_rational_qe_checker.py",
+      "sha256": "0a897f46e97f8462c4bdf24ad6086fe3f3b626bfeeecb11e32eb1ad1dd1f35f8"
+    },
+    {
+      "bytes": 11511,
+      "path": "engine/math_research_workspace.py",
+      "sha256": "e4def7be963f05ad3647e6bafaddb6d51d013e4cb5f970039c2df037955a2ffe"
+    },
+    {
+      "bytes": 13223,
+      "path": "engine/math_structure_maps.py",
+      "sha256": "4e760add4f267e132ea0a425ef7dde6ce84398a0efbc1f4c5705b5782b4d5cc4"
+    },
+    {
+      "bytes": 19559,
+      "path": "engine/math_theorem_graph.py",
+      "sha256": "1abf699f831c1ac8d56b577fcb976b8a343f8d5a87adfa25286124d1c73d9ec3"
+    },
+    {
+      "bytes": 16349,
+      "path": "engine/math_transformations.py",
+      "sha256": "3644b937a18108adeba3703f7e039c480af12105b8c159bceedb468ca08c9428"
+    },
+    {
+      "bytes": 1273,
+      "path": "engine/ME_F06_RECON_ENTRYPOINT.md",
+      "sha256": "c3e8dd64a379355fdaf85344c1b5d78cabb04a631b965c08e40584580cfb90e7"
+    },
+    {
+      "bytes": 2308,
+      "path": "engine/ME_F07_LEAN_BRIDGE.md",
+      "sha256": "d40e72446b1272f6308eb4b0f16a2418d52a78ff9e2d1b57e83f86910dfd04ee"
+    },
+    {
+      "bytes": 1759,
+      "path": "engine/ME_F09_RESEARCH_GUIDE.md",
+      "sha256": "1ad398ca92767a75e37006edc122008b1fc28ddb9226d5c688cdb81b96c62de3"
+    },
+    {
+      "bytes": 1637,
+      "path": "engine/ME_F10_SCOPE_CERTIFICATION_GUIDE.md",
+      "sha256": "68b536cf2e4f0924045e133a673fc567c0ae5841b1d33ec74ef208961d6a4cc1"
+    },
+    {
+      "bytes": 4150,
+      "path": "engine/ME_QA01_SEMANTIC_GUIDE.md",
+      "sha256": "75ae19c33e68124e162893ef185f6323bd14fe36b3c7dd8cacd5a01c3c7266ca"
+    },
+    {
+      "bytes": 6003,
+      "path": "engine/ME_QA02A_PRESBURGER_GUIDE.md",
+      "sha256": "1fcf597beade2ecf1b961cab2691feac802d313c3f1ce410bf14cb4c08e3f5cd"
+    },
+    {
+      "bytes": 5175,
+      "path": "engine/ME_QA02B_LINEAR_Q_GUIDE.md",
+      "sha256": "0ece6c808b3f079355381d4e1f17d5f011667d5d6a863e43c22a10d3fe7633d7"
+    },
+    {
+      "bytes": 2868,
+      "path": "engine/ME_QA03_CONSTRUCTIVE_INDUCTION_GUIDE.md",
+      "sha256": "84c6591bd118b8fff2d1545bd2f2bf73987e75734a502c9974933ba90f8ad15f"
+    },
+    {
+      "bytes": 4237,
+      "path": "engine/ME_QA03_WITNESS_GUIDE.md",
+      "sha256": "a724d15ad599b170148e5776248cf640e50f98cee3dc7f86f82d560f62146119"
+    },
+    {
+      "bytes": 2618,
+      "path": "engine/ME_QA04A_REGISTERED_ARITHMETIC_GUIDE.md",
+      "sha256": "82be16ddf69f036a6a607f8d889682ecbd9bceb1f7865027b153bb59fff44670"
+    },
+    {
+      "bytes": 4358,
+      "path": "engine/ME_QA04B_AFFINE_COMPOSITION_GUIDE.md",
+      "sha256": "5bfbaf30411baf02d108c464e7ad25decd61ecbf6f58ace7c8b54d549b308b5f"
+    },
+    {
+      "bytes": 2728,
+      "path": "engine/ME_QA04B_GOAL_REDUCTION_GUIDE.md",
+      "sha256": "ba2b1fa71528ef1f7f586748df91f789cb268f66a074fcdff91b05d4c8da6d24"
+    },
+    {
+      "bytes": 3565,
+      "path": "engine/ME_QA04B_INDUCTION_CASE_GRAPH_GUIDE.md",
+      "sha256": "a518bc67432dab8679237197d9efee8ceffe712c7c733fea5153438f0bdb016f"
+    },
+    {
+      "bytes": 3769,
+      "path": "engine/ME_QA04B_QA06_GUIDE.md",
+      "sha256": "cce84680a042a56429e06e84daa18033f6c5baa3415092f423b02fe931e98542"
+    },
+    {
+      "bytes": 2813,
+      "path": "engine/ME_QA04B_QUANTIFIED_INSTANCE_GUIDE.md",
+      "sha256": "323b6a5540806261cc54d7af5b9119126fc444cbd3a1e55b8b41c10638fbddea"
+    },
+    {
+      "bytes": 2707,
+      "path": "engine/ME_QA04B_SEQUENT_INFERENCE_GUIDE.md",
+      "sha256": "fc73ef696d54972d011362e97545a88cafc58c00752d04ddde08114758235ab5"
+    },
+    {
+      "bytes": 4300,
+      "path": "engine/ME_QA05A_PROOF_AUTHORITY_GUIDE.md",
+      "sha256": "9e213f6d7beccd1b2d9b7214a6915f3163a84fa0f796f7a621beb420c1209476"
+    },
+    {
+      "bytes": 3621,
+      "path": "engine/ME_QA05B_NEGATIVE_AUTHORITY_GUIDE.md",
+      "sha256": "074411a5bf49d43f5f4d8e5438daa65f1b828dcda00c6fe6f9d52e4a95d6801e"
+    },
+    {
+      "bytes": 1220,
+      "path": "engine/native_brain/COMPACT_PARENT_PINS.json",
+      "sha256": "7cfe6648424bcf6562d72fad2bee0cf37671e14d635ed106efd02e3b2ec9ee89"
+    },
+    {
+      "bytes": 18760,
+      "path": "engine/native_brain/composition_replay.py",
+      "sha256": "b4483fbf94466eea6376fee72efdd3ee383f6ff4dfc9559ecd20d3bd2a640e12"
+    },
+    {
+      "bytes": 23965,
+      "path": "engine/native_brain/independent_stage03.py",
+      "sha256": "2bc63521a5c482d8f67a49185a55020a35459184a177799ae89041cbb4791dac"
+    },
+    {
+      "bytes": 19665,
+      "path": "engine/native_brain/logic_cipher_fol.py",
+      "sha256": "b89414e759e4b753b21b0e09c808d71b0dfed2adad199e11851f6785198fd20f"
+    },
+    {
+      "bytes": 155648,
+      "path": "engine/native_brain/LOGIC_FOL_RUNTIME.sqlite",
+      "sha256": "74c2eadd95a5b0187fb1a28cbc73357ec6407928e0b11ad98e55a6441bc87c26"
+    },
+    {
+      "bytes": 1765,
+      "path": "engine/SOURCE_PINS.json",
+      "sha256": "f86fa805dced5dd98156ec41e14b30c6452fad60e4b6a36eebf3f240c4c36806"
+    },
+    {
+      "bytes": 21890,
+      "path": "engine/START_HERE_RUNTIME.md",
+      "sha256": "0bd0a271f279c525bc7cc21170fd326f35f1afed2809825c5fbb3fae14317424"
+    },
+    {
+      "bytes": 14421,
+      "path": "engine/tests/test_pr001_invariants.py",
+      "sha256": "923c9a12deb2eac3988a412d920ce334519f97de976371ca252f2225adc6c59c"
+    },
+    {
+      "bytes": 15015,
+      "path": "engine/tests/test_pr002_pillars_ab.py",
+      "sha256": "c06aaf7ff53e413b3058801689118cac9af1e28754aadf345a47232aad506cfa"
+    },
+    {
+      "bytes": 9352,
+      "path": "engine/tests/test_pr003_pillars_cd_and_demo.py",
+      "sha256": "5e8874612520ca358f7aae779dd1727edabe017a3a3fa96a2f7f87d9b90d592d"
+    },
+    {
+      "bytes": 14394,
+      "path": "engine/tests/test_pr004a_presburger_witness.py",
+      "sha256": "81e7ba25fca4efe932e78a46423656b7b244ff5254012a0d2975bd08407d4e4d"
+    },
+    {
+      "bytes": 11600,
+      "path": "engine/tests/test_pr004b1_laporta_baikov.py",
+      "sha256": "df75fd01d1c79edcb103161d3c04754fe8e46855310d51da0b777549a77ec0bb"
+    },
+    {
+      "bytes": 13464,
+      "path": "engine/tests/test_pr004b2_sos_cad.py",
+      "sha256": "4096a5f7f6dc54145d4351e44de7aca8e46520d4e0071a7385d0d0e785cf5083"
+    },
+    {
+      "bytes": 17881,
+      "path": "engine/tests/test_pr004c_taylor_models.py",
+      "sha256": "c4cc13eed10dcaf154f8209cb3c77adc904e835e258f98622ed079858095b604"
+    },
+    {
+      "bytes": 9382,
+      "path": "engine/tests/test_pr005_lean4_pr004_discharge.py",
+      "sha256": "90bb2c2bfe7d64fec9b78fe707792287bcc717dbf89b583305e5148d80e2a2b3"
+    },
+    {
+      "bytes": 5931,
+      "path": "engine/tests/test_pr006_dsl_and_gateway.py",
+      "sha256": "9cd8c2e0a5ecce119ed368a0fe896204a8e652a238824d9b3558e748ff7061f9"
+    },
+    {
+      "bytes": 32979,
+      "path": "engine/tests/test_pr007_qsim.py",
+      "sha256": "efe094ea7b94e464c80a9113e166df77fc12261fd2a7222888854e4af9a6da6b"
+    },
+    {
+      "bytes": 22416,
+      "path": "engine/tests/test_pr008_v21_expansions_and_llm_tools.py",
+      "sha256": "ce5f161c6b4adeec268d3d8becf22dad36dbb7cf318cfd9193c93aaa917cad13"
+    },
+    {
+      "bytes": 11502,
+      "path": "extensions/quadratic_reciprocity/checker.py",
+      "sha256": "16d7f9c7e415f43d49595ddbf98524a156f8380d39f8c223c95fe4a51fbb50bd"
+    },
+    {
+      "bytes": 1325,
+      "path": "extensions/quadratic_reciprocity/manifest.json",
+      "sha256": "b89d607992280fb7ec8d074cd69fc234758d063d561c842f71799954c8183ca9"
+    },
+    {
+      "bytes": 7468,
+      "path": "extensions/quadratic_reciprocity/solver.py",
+      "sha256": "506a7a231f204721af1ff651561a40fb423936d233b6266b9c8dc30b6eb0b5da"
+    },
+    {
+      "bytes": 3975,
+      "path": "extensions/quadratic_reciprocity/test_extension.py",
+      "sha256": "262f2ee69422ae1ac6251fb25fddedae75903a2f45b0d39b6aabbe6df0f1a6cb"
+    },
+    {
+      "bytes": 11984,
+      "path": "LLM_EXTENSION_DEVELOPMENT_GUIDE.md",
+      "sha256": "35251597e4dbe1bdeed9af31109e990ab4fc3fd61f064098c12db8837be9e4b7"
+    },
+    {
+      "bytes": 11502,
+      "path": "LLM_RESEARCH_GUIDE.md",
+      "sha256": "414ed7710e37cc215adb820f1913feef3ccde4d2b52397cc0f2d3572b6d9fbe0"
+    },
+    {
+      "bytes": 2024,
+      "path": "llms.txt",
+      "sha256": "aa7047f2be20f4fe8bf2520f0f6649050856d482ac1a268cdda17cff0718590c"
+    },
+    {
+      "bytes": 25335,
+      "path": "mcp_server.py",
+      "sha256": "9d412d85263c78658bd05849a826ae6d7b578ed2f4b95402c80d9b8a3e2dd06c"
+    },
+    {
+      "bytes": 6240,
+      "path": "QSIM_DGR_PLAN.md",
+      "sha256": "0a1942347542bf91b453ac1d5b957b73dc5ea58cd13694e2e7d3651c40e7c058"
+    },
+    {
+      "bytes": 12904,
+      "path": "README.md",
+      "sha256": "0821157ba31f922305529613ffc443ea12581e2f6f819fb5d111ac3f68455303"
+    },
+    {
+      "bytes": 20293,
+      "path": "scripts/benchmark_qsim.py",
+      "sha256": "d73c050f5db8874c40b5c4e97f33e8d9d6d470ce1a26e51031549a336c84475c"
+    },
+    {
+      "bytes": 6421,
+      "path": "scripts/package_public_release.py",
+      "sha256": "8c3fce0c1b3ac2b920a383be5a9d69d8402b03384839f8d7ce783f28ddc5270e"
+    },
+    {
+      "bytes": 11270,
+      "path": "scripts/scaffold_extension.py",
+      "sha256": "6925d773ea657df63e0c898a5be1395c5b343cebffbce548c549d7e5a1e39295"
+    },
+    {
+      "bytes": 4279,
+      "path": "scripts/verify_all.py",
+      "sha256": "1051abd8c711b4975757d3fd5dca57b76bd3f48e63fdf78acb425db1605b4c76"
+    },
+    {
+      "bytes": 202,
+      "path": "scripts/verify_all.sh",
+      "sha256": "b9b938b851afc36bd07f9406537dd3856c02b2809fd0769bef3ded3dcff04257"
+    },
+    {
+      "bytes": 5237,
+      "path": "scripts/verify_extension.py",
+      "sha256": "4573544b4afe81d46eb5f7327294f817104cbf308eed4c4251200d70a424b707"
+    }
+  ],
+  "product": "Math Engine v2.1 \u2014 Public LLM Research Edition",
+  "schema": "MATH_ENGINE_PUBLIC_RELEASE_MANIFEST_V2_1",
+  "total_bytes": 9740538,
+  "unpack_verified": true,
+  "version": "2.1.0"
+}

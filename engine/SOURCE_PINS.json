@@ -1,0 +1,33 @@
+{
+  "schema": "MATH_ENGINE_G1_PARENT_PINS_V1",
+  "sources": {
+    "calculation": {
+      "archive_bytes": 52075271,
+      "archive_filename": "MATH_ONE_CIPHER_WORKING.zip",
+      "archive_members": 2517,
+      "archive_sha256": "2e22e1c90aa14a0a793b15dc4cd30448033b44d398d0cf04d0bbb075b8e7d1c0",
+      "canonical_library_path": "/ChatGpt Victor/Calculation Engine/MATH_ONE_CIPHER_WORKING.zip",
+      "f_receipt_member": "CE_STATE_MACHINE_REPAIR/T4_G4_GATE_RECEIPT.json",
+      "f_receipt_sha256": "610a4caf60f5602d327a6c1e4065962b2c71ad482c77b0471e657a5586b7faf9",
+      "production_db_bytes": 157831168,
+      "production_db_member": "MATH_ONE_CIPHER/MATH_ONE_CIPHER_PRODUCTION.sqlite3",
+      "production_db_sha256": "3c34a137168824094524140bec7adfd7048358feb9c003d83517edbab03271d3",
+      "reported_scoped_status": "G4_SCOPED_OPERATIONAL_MATHEMATICAL_INSTRUMENT_QUALIFIED",
+      "zip_crc_status": "PASS"
+    },
+    "logic": {
+      "archive_bytes": 31463516,
+      "archive_filename": "LOGIC_CIPHER_NEXT_WORKER_CHECKPOINT.zip",
+      "archive_members": 684,
+      "archive_sha256": "134d43b40d2da048756cf1183f40cedf7f42ba58a55519e9e25f0cde219fe4d1",
+      "canonical_library_path": "/ChatGpt Victor/Logic Cipher/LOGIC_CIPHER_NEXT_WORKER_CHECKPOINT.zip",
+      "f_receipt_member": "Audits/G3IndependentQualification/G3_F_GRADUATION_RECEIPT.json",
+      "f_receipt_sha256": "84c00fdf2d8b47a0ef153afb447c7d8bfc2c8f35e2feda4c09122f08f3150ca4",
+      "production_db_bytes": 143441920,
+      "production_db_member": "LOGIC_CIPHER_WORKING.sqlite",
+      "production_db_sha256": "9241daaaf59ac0189f639e89196172ba612c1af9db7b21f4fa4509883267f57f",
+      "reported_scoped_status": "G3_F_GRADUATED_WITH_EXPLICIT_LOGICAL_SCOPE",
+      "zip_crc_status": "PASS"
+    }
+  }
+}

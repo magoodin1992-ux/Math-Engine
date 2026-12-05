@@ -1,0 +1,18 @@
+# ME-QA-05b — interpreted negative-proof authority
+
+**Status:** Scoped, rule-language sound negative authority certified; no complete quantified arithmetic solver. Main `ME-QA-05` remains OPEN pending full rule coverage for complete Presburger and rational QE decision procedures.
+
+`engine/math_arithmetic_refutation.py` independently checks `MATH_ENGINE_QA05B_INTERPRETED_REFUTATION_CERT_V1` through existing `math_check`, local MCP API 1.10.3. Required exact fields: `schema`, `source`, `compiled`, `kind`, `evidence`, `checker_source_sha256`. The last is the hash of the installed source; integrity alone is not mathematical authority. The QA-01 source-alignment checker always replays the whole typed claim.
+
+Two admissible negative proofs, both scope-preserving:
+
+- `GROUND_INTERPRETED_COUNTEREXAMPLE`: `evidence` contains `{"sort":"Z","value":1}` or canonical rational `{"sort":"Q","value":[1,2]}`. Only for **closed unconditional top-level universal** statements. Check the witness belongs to the exact named arithmetic sort, evaluate its declared guard, and evaluate the *entire quantifier-free body* false under exact integer/rational arithmetic. Uninterpreted constants, functions, predicates and unresolved inner quantifiers fail closed. This is a real interpreted counterexample, not finite-model non-entailment.
+- `PROOF_OF_EXACT_NEGATION`: `evidence` is a full original `MATH_ENGINE_QA05A_ARITHMETIC_PROOF_V1` with `claim=REFUTED`, the identical source and compiled goal, original source checksum pin, and an independently checked derivation of its exact negation. This supports quantified claims with nested quantifiers **only when their actual proof is present**. Assumptions are reported as *relative scope* and are not silently promoted to unconditional theorem falsity.
+
+An `UNINTERPRETED_NONENTAILMENT`, unsupported nested finite sample, wrong-sort/out-of-domain witness, fake negation proof, tampered arithmetic, rehashed metadata, or stale checker-source hash is not a certified arithmetic refutation. All evaluation is bounded with explicit resource limits, but no finite testing or sampling is used to establish universal validity.
+
+**Soundness argument:** for a universal claim `forall x : D, G(x) -> P(x)`, a correctly typed `w` satisfying `G(w)` and falsifying `P(w)` is a semantic counterexample, by the truth conditions of interpreted universal quantification. All supported ground expression constructors are evaluated exactly over embedded `Z`, `N`, `Z+`, or `Q`; Boolean evaluation is by induction on the formula tree, not a solver assertion. The alternative exact-negation certificate replays every inference by the unchanged QA-05a proof checker; under named hypotheses this proves their entailment of the negation, **not an unchecked global counterexample**. Neither route imports uninterpreted logical non-entailment.
+
+Evidence: Research archive `engine/certification/ME_QA05B_NEGATIVE_AUTHORITY_CERTIFICATION_20261120.md` and individually saved `engine/certification/ME_QA05B/` certificate/replay files. Previous QA-05a checker `math_arithmetic_proof.py` remains byte-identical, preserving old certificate replay. The native N/R/H journal remains at revision 19.
+
+**Next true dependency:** QA-02b complete, proof-producing first-order linear ordered rational arithmetic (including alternating quantifiers), with a complete reduction/certificate calculus; QA-02a full Presburger thereafter. General QA-05 proof authority remains OPEN pending actual QE certificates and full negative-decision completeness. External Lean kernel remains operator-deferred; Erdős–Straus DUD-63 OPEN.

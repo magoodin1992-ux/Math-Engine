@@ -1,0 +1,22 @@
+{
+  "schema": "MATH_ENGINE_F06_METHOD_SCHEMAS_V1",
+  "id": "NEWTON_FINITE_DIFFERENCE_MODULAR_DESCENT",
+  "N": "F05_COEFFICIENTWISE_MODULAR_INVARIANCE_NOT_PROVED",
+  "R": "INTEGER_COEFFICIENT_POLYNOMIAL_ON_NATURAL_NUMBERS",
+  "H": "EXACT_NEWTON_FORWARD_DIFFERENCES_WITH_BINOMIAL_BASIS_RECONSTRUCTION",
+  "checker_sha256": "59d730efd0ad8cb2fba10def03b84536996a85ea126b7835604435c8b2affb6e",
+  "origin_failure": {
+    "polynomial": [
+      0,
+      -1,
+      0,
+      1
+    ],
+    "step": 1,
+    "modulus": 2,
+    "f05_result": "UNRESOLVED",
+    "failed_sufficient_test": "coefficientwise"
+  },
+  "epistemic_scope": "CHECKED_REUSABLE_TACTIC_NOT_UNRESTRICTED_THEOREM",
+  "admission_sha256": "606ee8778f480e28d003a0cc42236bff9b9b91aa31acf3cd5ee210524254d842"
+}

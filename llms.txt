@@ -1,0 +1,17 @@
+# Math Engine v2.1 — Public LLM Research Edition
+> Offline, zero-float, zero-hallucination (ECHR = 0.0%) proof-carrying mathematical research engine for LLMs, with 64 Core capabilities, Rust fast kernel, audited LLM extension framework, and zero-dependency stdio MCP server.
+
+## Primary Guides
+- [README.md](README.md): Architecture overview, 60-second quickstart, MCP setup, and capability atlas.
+- [LLM_RESEARCH_GUIDE.md](LLM_RESEARCH_GUIDE.md): Complete manual for LLMs conducting exact mathematical research (epistemic dispositions, Move-37 countermodel loop, capability selection tree, exact JSON schemas, Pillar C Proof DAGs).
+- [LLM_EXTENSION_DEVELOPMENT_GUIDE.md](LLM_EXTENSION_DEVELOPMENT_GUIDE.md): Step-by-step developer guide teaching LLMs how to design, scaffold, AST-audit, hostile-tamper-test, and register new mathematical operations.
+- [AGENTS.md](AGENTS.md): Universal AI agent operating contract and verification gate.
+- [BENCHMARK_AND_AUDIT_REPORT.md](BENCHMARK_AND_AUDIT_REPORT.md): Measured timings, test pass matrix, and adversarial tamper audit results.
+
+## Key Entrypoints
+- [mcp_server.py](mcp_server.py): Zero-dependency pure-Python stdio JSON-RPC 2.0 MCP server (10 tools, 3 resources).
+- [engine/math_engine.py](engine/math_engine.py): Canonical offline CLI (`ask`, `solve`, `check`, `capabilities`, `describe`, `doctor`, `benchmark`, `scaffold-extension`, `verify-extension`).
+- [scripts/scaffold_extension.py](scripts/scaffold_extension.py): Generates AST-isolated extension skeletons under `extensions/<name>/`.
+- [scripts/verify_extension.py](scripts/verify_extension.py): Static AST isolation + registry pinning + tamper-test auditor for extensions.
+- [scripts/verify_all.py](scripts/verify_all.py): Cross-platform master verification suite (PR-001..PR-008 + extensions + quarantine scan).
+- [extensions/quadratic_reciprocity/manifest.json](extensions/quadratic_reciprocity/manifest.json): Complete working reference extension (Legendre/Jacobi reciprocity + Tonelli-Shanks modular sqrt).
